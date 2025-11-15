@@ -1,0 +1,12 @@
+.headerContainer {
+  padding: 0 5%;
+  height: 10vh;
+  min-height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+    max-width: 320px;
+}

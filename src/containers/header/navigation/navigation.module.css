@@ -1,0 +1,8 @@
+.navigationContainer span {
+  margin-right: 1.5em;
+  font-weight: 300;
+}
+.active {
+  text-decoration: underline;
+  text-underline-position: under;
+}

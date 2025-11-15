@@ -1,0 +1,14 @@
+.button {
+  height: 60%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.button span:hover {
+  cursor: pointer;
+}
+.arrow {
+  height: 20px;
+  width: 20px;
+  margin-left: 1em;
+}

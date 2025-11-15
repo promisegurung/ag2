@@ -1,0 +1,45 @@
+.articlesContainer {
+  padding: 10% 15%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}
+.articles {
+  margin-top: 3em;
+  display: flex;
+  overflow-x: scroll;
+  scrollbar-width: none;
+}
+.articles::-webkit-scrollbar {
+  display: none;
+}
+.article {
+  width: max-content;
+  margin-right: 3em;
+  display: flex;
+}
+.image {
+  background-color: blue;
+  background-image: url("../../assets/article1.jpg");
+  background-size: cover;
+  height: 280px;
+  width: 320px;
+  margin-right: 2em;
+}
+.content {
+  width: max-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.title {
+  max-width: 25ch;
+  font-size: 2rem;
+  margin-bottom: 1em;
+}
+.controls {
+  margin-top: 3em;
+  display: flex;
+  justify-content: space-between;
+}

@@ -1,0 +1,12 @@
+.prevArrow,
+.nextArrow {
+  height: 20px;
+  width: 20px;
+}
+.prevArrow:hover, .nextArrow:hover {
+  cursor: pointer;
+}
+.prevArrow {
+  transform: rotate(180deg);
+  margin-right: 1em;
+}
